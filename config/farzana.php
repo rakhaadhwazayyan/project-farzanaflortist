@@ -4,6 +4,11 @@ return [
     'nama' => 'Farzana Florist',
     'tagline' => 'Papan bunga custom untuk setiap momen berharga',
     'alamat' => 'Rokan Hilir, Riau',
+    'jam_operasional' => 'Setiap, 07.00 - 21.00 WIB',
+    'estimasi' => 'Pengerjaan 1-2 hari. Pesan paling lambat H-3 sebelum acara.',
+    'area_antar' => 'Rokan Hilir dan sekitarnya',
+    'instagram' => 'https://instagram.com/farzana.florist',
+    'maps' => '',
     // Ganti dengan nomor WhatsApp admin (format internasional tanpa +, contoh 6281234567890)
     'whatsapp' => env('FARZANA_WA', '6281234567890'),
     // Persentase uang muka (DP) dari total pesanan

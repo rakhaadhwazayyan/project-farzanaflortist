@@ -4,7 +4,7 @@
 
 <section class="hero p-4 p-md-5 mb-5">
     <div class="row align-items-center">
-        <div class="col-md-7">
+        <div class="col-md-6">
             <span class="chip mb-3">Papan Bunga Custom &bull; Rokan Hilir</span>
             <h1>Papan bunga cantik untuk setiap momen berharga</h1>
             <p class="lead">Pilih model dari katalog atau pesan desain sesuai keinginan Anda. Pantau perkembangan pembuatan dan terima foto dokumentasi pemasangan.</p>
@@ -13,8 +13,8 @@
                 <a href="{{ route('pesanan.create') }}" class="btn btn-outline-light btn-lg">Pesan Custom</a>
             </div>
         </div>
-        <div class="col-md-5 text-center mt-4 mt-md-0">
-            <img src="{{ asset('img/hero-papan.svg') }}" alt="Papan bunga" class="hero-img img-fluid">
+        <div class="col-md-6 mt-4 mt-md-0">
+            <img src="{{ asset('img/hero.jpeg') }}" alt="Papan bunga Farzana Florist terpasang di lokasi acara" class="hero-foto">
         </div>
     </div>
 </section>
@@ -62,6 +62,68 @@
                 <i class="bi {{ $ikon }} fs-2 text-tan"></i>
                 <div class="fw-semibold mt-2">{{ $judul }}</div>
                 <small class="text-tan">{{ $teks }}</small>
+            </div>
+        </div>
+        @endforeach
+    </div>
+</section>
+
+<section class="mb-5">
+    <h3 class="mb-3">Kenapa Memilih Farzana Florist</h3>
+    <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm p-3">
+                <i class="bi bi-clock-history fs-2 text-tan"></i>
+                <div class="fw-semibold mt-2">Waktu Pengerjaan</div>
+                <p class="text-tan mb-0">{{ config('farzana.estimasi') }}</p>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm p-3">
+                <i class="bi bi-truck fs-2 text-tan"></i>
+                <div class="fw-semibold mt-2">Area Pengantaran</div>
+                <p class="text-tan mb-0">{{ config('farzana.area_antar') }}</p>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm p-3">
+                <i class="bi bi-calendar-check fs-2 text-tan"></i>
+                <div class="fw-semibold mt-2">Jam Operasional</div>
+                <p class="text-tan mb-0">{{ config('farzana.jam_operasional') }}</p>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm p-3">
+                <i class="bi bi-geo-alt fs-2 text-tan"></i>
+                <div class="fw-semibold mt-2">Alamat</div>
+                <p class="text-tan mb-0">
+                    {{ config('farzana.alamat') }}
+                    @if (config('farzana.maps'))
+                    <br><a href="{{ config('farzana.maps') }}" target="_blank" rel="noopener">Lihat di peta</a>
+                    @endif
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mb-5">
+    <h3 class="mb-3">Pertanyaan yang Sering Diajukan</h3>
+    <div class="accordion" id="faq">
+        @foreach ([
+        ['Bagaimana cara pembayarannya?', 'Setelah pesanan dikonfirmasi admin, Anda dapat membayar DP '.config('farzana.dp_persen').'% atau langsung lunas, lalu mengunggah bukti transfer di halaman pesanan. Sisa pembayaran dilunasi lewat menu yang sama.'],
+        ['Bisakah desain diubah setelah memesan?', 'Detail pesanan dapat Anda ubah sendiri selama statusnya masih Menunggu Konfirmasi. Setelah dikonfirmasi, hubungi admin lewat kolom pesan di halaman pesanan.'],
+        ['Bagaimana jika ingin membatalkan pesanan?', 'Pesanan yang belum dikonfirmasi dapat dihapus sendiri. Setelah dikonfirmasi, hubungi admin. [ISI KETENTUAN PENGEMBALIAN DP SESUAI KEBIJAKAN ANDA.]'],
+        ['Berapa lama pengerjaannya?', config('farzana.estimasi')],
+        ['Apakah ada bukti papan sudah terpasang?', 'Ada. Setelah papan dipasang, tekan Minta Foto Dokumentasi di halaman pesanan, lalu admin mengirim fotonya lewat WhatsApp.'],
+        ] as [$tanya, $jawab])
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button {{ $loop->first ? '' : 'collapsed' }}" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#faq{{ $loop->index }}">{{ $tanya }}</button>
+            </h2>
+            <div id="faq{{ $loop->index }}" class="accordion-collapse collapse {{ $loop->first ? 'show' : '' }}" data-bs-parent="#faq">
+                <div class="accordion-body">{{ $jawab }}</div>
             </div>
         </div>
         @endforeach

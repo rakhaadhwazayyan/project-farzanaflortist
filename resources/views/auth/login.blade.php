@@ -25,11 +25,6 @@
             <p class="text-center mt-3 mb-0">Belum punya akun? <a href="{{ route('register') }}" class="fw-semibold">Daftar</a></p>
         </div>
     </div>
-    <div class="card mt-3 border-0 bg-transparent">
-        <div class="card-body small text-tan text-center">
-            Akun contoh (kata sandi <strong>password</strong>):<br>
-            owner@farzana.test &bull; admin@farzana.test &bull; customer@farzana.test
-        </div>
-    </div>
+
 </div>
 @endsection

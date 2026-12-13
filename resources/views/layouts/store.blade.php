@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="{{ asset('vendor/bootstrap-icons/bootstrap-icons.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-fonts.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-store.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/farzana-komponen.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/farzana-perbaikan.css') }}">
     @stack('styles')
 </head>
 
@@ -131,6 +131,13 @@
                         href="https://wa.me/{{ config('farzana.whatsapp') }}?text={{ rawurlencode('Halo Farzana Florist, saya ingin bertanya tentang papan bunga.') }}">
                         <i class="bi bi-whatsapp"></i> Chat WhatsApp
                     </a>
+                    <ul class="list-unstyled small mt-3 mb-0">
+                        <li><i class="bi bi-clock"></i> {{ config('farzana.jam_operasional') }}</li>
+                        <li><i class="bi bi-geo-alt"></i> {{ config('farzana.alamat') }}</li>
+                        @if (config('farzana.instagram'))
+                        <li><a href="{{ config('farzana.instagram') }}" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> Instagram</a></li>
+                        @endif
+                    </ul>
                 </div>
             </div>
             <hr class="border-secondary">

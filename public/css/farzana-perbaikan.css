@@ -1,0 +1,89 @@
+/* ===== Poin 3 & 4: lebar penuh dan footer menempel di dasar ===== */
+html,
+body {
+    width: 100%;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+body > main.container {
+    flex: 1 0 auto;
+}
+.navbar-ff,
+.footer-ff {
+    width: 100%;
+}
+
+/* ===== Poin 6: kontras dan ukuran teks ===== */
+.text-tan {
+    color: #7a6048 !important;
+}
+.tabel-info th {
+    color: #7a6048;
+}
+.form-text {
+    color: #6b5646;
+}
+.small,
+small {
+    font-size: 0.9rem;
+}
+.chip {
+    font-size: 0.85rem;
+}
+.footer-ff a.btn-ff-amber,
+.footer-ff a.btn-ff-amber:hover {
+    color: #493b32;
+}
+.form-check-input {
+    width: 1.15em;
+    height: 1.15em;
+    border: 2px solid #7a6048;
+}
+.form-check-input:checked {
+    background-color: #493b32;
+    border-color: #493b32;
+}
+
+/* ===== Poin 10: kolom isian lebih tegas, fokus jelas ===== */
+.form-control,
+.form-select {
+    border: 1px solid #bfae98;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: #493b32;
+    box-shadow: 0 0 0 0.25rem rgba(255, 192, 60, 0.45);
+}
+.btn:focus-visible,
+.nav-link:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ffc03c;
+    outline-offset: 2px;
+}
+
+/* ===== Penyempurnaan: tombol navbar mudah diketuk (min 44px) ===== */
+.navbar-ff .btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+/* Tombol WhatsApp melayang tidak menutupi footer di HP */
+@media (max-width: 576px) {
+    .footer-ff {
+        padding-bottom: 4.5rem;
+    }
+}
+
+/* ===== Poin 8: foto hero ===== */
+.hero-foto {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
