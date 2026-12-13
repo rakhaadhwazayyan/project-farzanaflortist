@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="{{ asset('vendor/bootstrap-icons/bootstrap-icons.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-fonts.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-store.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/farzana-komponen.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-perbaikan.css') }}">
     @stack('styles')
 </head>
