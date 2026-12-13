@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="{{ asset('css/farzana-store.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-komponen.css') }}">
     <link rel="stylesheet" href="{{ asset('css/farzana-perbaikan.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/farzana-tema.css') }}">
     @stack('styles')
 </head>
 

@@ -1,0 +1,249 @@
+:root {
+    /* Variabel warna (ubah di sini bila ingin ganti warna) */
+    --color-primary: #4A3C33;
+    /* struktur: navbar, footer, tombol utama */
+    --color-accent: #FFC13D;
+    /* CTA: hanya latar tombol + teks cokelat tua */
+    --color-rose: #C65D7B;
+    /* aksen: ikon, garis, hover (BUKAN untuk teks kecil) */
+    --color-rose-dark: #A63D5E;
+    /* aksen untuk teks dan label */
+    --color-leaf: #5E7F5B;
+    /* hijau daun, opsional */
+    --color-bg: #FAF6EF;
+    --color-surface: #FFFFFF;
+    --color-text: #2E241E;
+    --color-text-muted: #6B5A4E;
+    --color-border: #9C8872;
+    --color-error: #B3261E;
+    --color-success: #2E7D4F;
+
+
+    /* Menimpa variabel lama / Bootstrap agar semua ikut berubah */
+    --ff-tan: #6B5A4E;
+    --bs-body-bg: #FAF6EF;
+    --bs-body-color: #2E241E;
+    --bs-secondary: #6B5A4E;
+    --bs-secondary-rgb: 107, 90, 78;
+    --bs-success: #2E7D4F;
+    --bs-success-rgb: 46, 125, 79;
+    --bs-danger: #B3261E;
+    --bs-danger-rgb: 179, 38, 30;
+}
+
+
+/* ---------- 1. Teks dan kontras ---------- */
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-text);
+}
+
+.text-tan,
+.tabel-info th,
+.form-text {
+    color: var(--color-text-muted) !important;
+}
+
+a:hover {
+    color: var(--color-rose-dark);
+}
+
+.badge.bg-secondary {
+    background-color: var(--color-text-muted) !important;
+    color: #fff;
+}
+
+.badge.bg-warning {
+    color: var(--color-text) !important;
+}
+
+.badge.bg-info {
+    background-color: #CFE8F0 !important;
+    color: var(--color-text) !important;
+}
+
+
+/* ---------- 2. Kuning hanya sebagai latar tombol + teks cokelat ---------- */
+.btn-ff-amber,
+.btn-ff-amber:hover,
+.btn-ff-amber:focus {
+    color: var(--color-primary) !important;
+}
+
+.navbar-ff .nav-link {
+    color: #F1E8DC;
+}
+
+.navbar-ff .nav-link:hover,
+.navbar-ff .nav-link.active {
+    color: var(--color-accent);
+}
+
+
+/* ---------- 3. Aksen rose (hemat: ikon, hover, label) ---------- */
+.kartu-produk:hover {
+    border-color: var(--color-rose);
+}
+
+.kartu-kategori:hover {
+    background: #FBE4EB;
+    border-color: var(--color-rose);
+}
+
+.kartu-kategori i,
+.card.h-100>i.text-tan {
+    color: var(--color-rose-dark) !important;
+}
+
+
+/* ---------- 4. Hero terang, navbar dan footer tetap cokelat ---------- */
+.hero {
+    background: linear-gradient(135deg, #FFF6E0 0%, #FFFFFF 65%);
+    color: var(--color-text);
+    border: 1px solid #EADFCF;
+}
+
+.hero h1 {
+    color: var(--color-primary);
+}
+
+.hero .lead {
+    color: var(--color-text-muted);
+}
+
+.hero .chip {
+    background: #FFFFFF;
+    color: var(--color-rose-dark);
+    border: 1px solid #F0D3DC;
+}
+
+.hero .btn-outline-light {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.hero .btn-outline-light:hover {
+    background: var(--color-primary);
+    color: #fff;
+}
+
+.hero-img {
+    filter: drop-shadow(0 10px 18px rgba(74, 60, 51, .22));
+}
+
+
+/* ---------- 5. Warna semantik ---------- */
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--color-error);
+}
+
+.invalid-feedback {
+    color: var(--color-error);
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--color-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 .25rem rgba(255, 193, 61, .45);
+}
+
+
+/* ---------- Label kategori acara (warna halus, kontras lolos) ---------- */
+.chip {
+    background: #EFE7DA;
+    color: var(--color-primary);
+    font-size: .85rem;
+}
+
+.chip-kategori {
+    background: #EFE7DA;
+    color: var(--color-primary);
+}
+
+.kat-pernikahan {
+    background: #FBE4EB;
+    color: #8A2F4D;
+}
+
+.kat-duka-cita {
+    background: #E4EDE2;
+    color: #3D5A3B;
+}
+
+.kat-ucapan-selamat {
+    background: #FFF0C7;
+    color: #5C4300;
+}
+
+.kat-wisuda-prestasi {
+    background: #E3EBF5;
+    color: #2F4A6B;
+}
+
+
+/* ---------- Komponen bersama ---------- */
+.status-stepper li {
+    color: var(--color-text-muted);
+}
+
+.timeline .waktu,
+.chat-nama {
+    color: var(--color-text-muted);
+}
+
+/* ---------- Perbaikan: footer, FAQ ---------- */
+.footer-ff h1,
+.footer-ff h2,
+.footer-ff h3,
+.footer-ff h4,
+.footer-ff h5,
+.footer-ff h6 {
+    color: #FFFFFF;
+}
+
+
+.accordion {
+    --bs-accordion-active-bg: #FFF6E0;
+    --bs-accordion-active-color: #4A3C33;
+    --bs-accordion-btn-focus-border-color: #9C8872;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 .25rem rgba(255, 193, 61, .45);
+    --bs-accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%234A3C33'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.accordion-button {
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-weight: 600;
+}
+
+/* ---------- Opsional: lebih berwarna ---------- */
+.hero {
+    background: linear-gradient(135deg, #FFF1CC 0%, #FBE4EB 100%);
+}
+
+
+section h3::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--color-rose);
+    margin-top: .4rem;
+}

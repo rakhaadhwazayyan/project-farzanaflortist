@@ -27,7 +27,7 @@
     </div>
 
     <div class="col-lg-6">
-        <span class="chip chip-kategori">{{ $produk->kategori->nama }}</span>
+        <span class="chip chip-kategori kat-{{ $produk->kategori->slug }}">{{ $produk->kategori->nama }}</span>
         <h2 class="mt-2">{{ $produk->nama }}</h2>
         <div class="harga fs-3 mb-3">@rupiah($produk->harga)</div>
 

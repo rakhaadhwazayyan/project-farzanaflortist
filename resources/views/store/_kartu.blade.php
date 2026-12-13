@@ -3,7 +3,7 @@
         <img src="{{ $produk->foto_url }}" class="gambar" alt="{{ $produk->nama }}" loading="lazy">
     </a>
     <div class="card-body pb-2">
-        <span class="chip chip-kategori">{{ $produk->kategori->nama }}</span>
+        <span class="chip chip-kategori kat-{{ $produk->kategori->slug }}">{{ $produk->kategori->nama }}</span>
         <h6 class="mt-2 mb-1"><a href="{{ route('store.produk', $produk) }}" class="text-decoration-none">{{ $produk->nama }}</a></h6>
         <div class="small text-tan mb-2">{{ $produk->jenis }} &bull; {{ $produk->ukuran }}</div>
         <div class="harga">@rupiah($produk->harga)</div>
