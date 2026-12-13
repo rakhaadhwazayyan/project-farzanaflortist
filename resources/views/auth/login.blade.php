@@ -4,7 +4,7 @@
 <div class="auth-card">
     <div class="card shadow-sm">
         <div class="card-body p-4">
-            <h2 class="text-center mb-1">Welcome Back!</h2>
+            <h2 class="text-center mb-1">Selamat Datang!</h2>
             <p class="text-center text-tan">Masuk untuk memesan dan memantau papan bunga Anda.</p>
             <form method="POST" action="{{ route('login') }}">
                 @csrf
@@ -30,7 +30,7 @@
                     <a class="small" target="_blank" rel="noopener"
                         href="https://wa.me/{{ config('farzana.whatsapp') }}?text={{ rawurlencode('Halo Farzana Florist, saya lupa kata sandi akun saya. Email: ') }}">Lupa kata sandi?</a>
                 </div>
-                <button class="btn btn-primary w-100">SIGN IN</button>
+                <button class="btn btn-primary w-100">Masuk</button>
             </form>
             <p class="text-center mt-3 mb-0">Belum punya akun? <a href="{{ route('register') }}" class="fw-semibold">Daftar</a></p>
         </div>
