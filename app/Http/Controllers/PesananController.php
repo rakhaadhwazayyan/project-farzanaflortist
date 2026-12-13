@@ -81,7 +81,7 @@ class PesananController extends Controller
 
         return view('pesanan.form', [
             'pesanan' => $pesanan,
-            'judul' => 'Pesan Papan Bunga',
+            'judul' => 'Pesan Papan Bunga Custom',
             'action' => route('pesanan.ringkasan'),
             'method' => 'POST',
             'tombol' => 'Lihat Ringkasan Pesanan',
@@ -141,8 +141,8 @@ class PesananController extends Controller
         ]);
 
         Notifikasi::keAdmin(
-            'Pesanan baru '.$pesanan->kode,
-            auth()->user()->name.' mengirim pesanan baru. Mohon konfirmasi model dan detail pesanan.',
+            'Pesanan baru ' . $pesanan->kode,
+            auth()->user()->name . ' mengirim pesanan baru. Mohon konfirmasi model dan detail pesanan.',
             $pesanan->id,
             route('admin.pesanan.show', $pesanan)
         );
@@ -157,7 +157,7 @@ class PesananController extends Controller
     {
         $this->milikSaya($pesanan);
 
-        $pesanan->load(['produk', 'pembayaran', 'progres' => fn ($q) => $q->latest(), 'pesan.user']);
+        $pesanan->load(['produk', 'pembayaran', 'progres' => fn($q) => $q->latest(), 'pesan.user']);
 
         return view('pesanan.show', compact('pesanan'));
     }
@@ -173,7 +173,7 @@ class PesananController extends Controller
 
         return view('pesanan.form', [
             'pesanan' => $pesanan,
-            'judul' => 'Ubah Pesanan '.$pesanan->kode,
+            'judul' => 'Ubah Pesanan ' . $pesanan->kode,
             'action' => route('pesanan.update', $pesanan),
             'method' => 'PUT',
             'tombol' => 'Simpan Perubahan',
@@ -207,7 +207,7 @@ class PesananController extends Controller
         ]);
 
         Notifikasi::keAdmin(
-            'Pesanan '.$pesanan->kode.' diperbarui',
+            'Pesanan ' . $pesanan->kode . ' diperbarui',
             'Pelanggan mengubah detail pesanan sebelum dikonfirmasi.',
             $pesanan->id,
             route('admin.pesanan.show', $pesanan)
@@ -272,8 +272,8 @@ class PesananController extends Controller
         ]);
 
         Notifikasi::keAdmin(
-            'Bukti pembayaran '.$pesanan->kode,
-            auth()->user()->name.' mengunggah bukti pembayaran '.Pembayaran::TIPE[$data['tipe']].'. Mohon diverifikasi.',
+            'Bukti pembayaran ' . $pesanan->kode,
+            auth()->user()->name . ' mengunggah bukti pembayaran ' . Pembayaran::TIPE[$data['tipe']] . '. Mohon diverifikasi.',
             $pesanan->id,
             route('admin.pesanan.show', $pesanan)
         );
@@ -295,8 +295,8 @@ class PesananController extends Controller
         ]);
 
         Notifikasi::keAdmin(
-            'Pesan baru pada '.$pesanan->kode,
-            auth()->user()->name.': '.str($data['isi'])->limit(80),
+            'Pesan baru pada ' . $pesanan->kode,
+            auth()->user()->name . ': ' . str($data['isi'])->limit(80),
             $pesanan->id,
             route('admin.pesanan.show', $pesanan)
         );
@@ -320,8 +320,8 @@ class PesananController extends Controller
         $pesanan->update(['dokumentasi_diminta_at' => now()]);
 
         Notifikasi::keAdmin(
-            'Permintaan foto dokumentasi '.$pesanan->kode,
-            auth()->user()->name.' meminta foto dokumentasi pemasangan sebagai bukti penyelesaian.',
+            'Permintaan foto dokumentasi ' . $pesanan->kode,
+            auth()->user()->name . ' meminta foto dokumentasi pemasangan sebagai bukti penyelesaian.',
             $pesanan->id,
             route('admin.pesanan.show', $pesanan)
         );
