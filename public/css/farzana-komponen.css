@@ -1,0 +1,35 @@
+/* Komponen bersama (toko & panel): stepper status, timeline, chat, galeri */
+.status-stepper { display:flex; gap:0; margin:0; padding:0; list-style:none; }
+.status-stepper li { flex:1; text-align:center; position:relative; font-size:.8rem; color:#A68B72; }
+.status-stepper li .titik { width:34px; height:34px; border-radius:50%; background:#EFE7DA; color:#A68B72; display:flex; align-items:center; justify-content:center; margin:0 auto .4rem; position:relative; z-index:2; font-size:1rem; }
+.status-stepper li::before { content:''; position:absolute; top:17px; left:-50%; width:100%; height:3px; background:#EFE7DA; z-index:1; }
+.status-stepper li:first-child::before { display:none; }
+.status-stepper li.selesai .titik { background:#493B32; color:#fff; }
+.status-stepper li.selesai::before, .status-stepper li.aktif::before { background:#493B32; }
+.status-stepper li.aktif .titik { background:#FFC03C; color:#493B32; box-shadow:0 0 0 5px rgba(255,192,60,.3); }
+.status-stepper li.aktif, .status-stepper li.selesai { color:#493B32; font-weight:600; }
+
+.timeline { list-style:none; margin:0; padding:0 0 0 1.4rem; border-left:3px solid #EFE7DA; }
+.timeline > li { position:relative; padding:0 0 1.2rem 1rem; }
+.timeline > li::before { content:''; position:absolute; left:-1.95rem; top:.25rem; width:14px; height:14px; border-radius:50%; background:#FFC03C; border:3px solid #fff; box-shadow:0 0 0 2px #A68B72; }
+.timeline .waktu { font-size:.78rem; color:#A68B72; }
+.timeline img.foto-progres { max-width:220px; border-radius:.6rem; margin-top:.5rem; cursor:zoom-in; }
+
+.chat-box { max-height:340px; overflow-y:auto; background:#FAF7F0; border-radius:.75rem; padding:1rem; }
+.chat-baris { display:flex; margin-bottom:.7rem; }
+.chat-baris.saya { justify-content:flex-end; }
+.chat-gelembung { max-width:80%; padding:.55rem .85rem; border-radius:1rem; background:#fff; border:1px solid #EFE7DA; }
+.chat-baris.saya .chat-gelembung { background:#FFC03C; border-color:#FFC03C; color:#493B32; }
+.chat-nama { font-size:.72rem; color:#A68B72; display:block; }
+
+.bukti-thumb { width:56px; height:56px; object-fit:cover; border-radius:.4rem; cursor:zoom-in; }
+.zoomable { cursor:zoom-in; }
+
+/* Utilitas bersama (dipakai di toko & panel) */
+.text-tan { color:#A68B72 !important; }
+.harga { color:#493B32; font-weight:700; font-size:1.1rem; }
+.chip { display:inline-block; padding:.15rem .6rem; border-radius:2rem; background:#FFF1CC; color:#493B32; font-size:.75rem; font-weight:500; }
+.chip-kategori { background:#F1E9DC; }
+.tabel-info th { width:38%; color:#A68B72; font-weight:500; }
+.btn-ff-amber { background:#FFC03C; border-color:#FFC03C; color:#493B32; font-weight:600; }
+.btn-ff-amber:hover { background:#f2b02a; border-color:#f2b02a; color:#493B32; }

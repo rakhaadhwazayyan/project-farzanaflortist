@@ -1,0 +1,31 @@
+/* Tema Farzana Florist di atas Volt — palet: #FAF7F0 #FFC03C #493B32 #A68B72 #FFFFFF */
+:root { --ff-cream:#FAF7F0; --ff-amber:#FFC03C; --ff-brown:#493B32; --ff-tan:#A68B72; --ff-white:#FFFFFF; }
+body { background:var(--ff-cream) !important; color:var(--ff-brown); }
+h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6 { color:var(--ff-brown); }
+.bg-gray-800, .navbar-theme-primary { background-color:var(--ff-brown) !important; }
+.sidebar .nav-item .nav-link { color:#EADFD2; border-radius:.5rem; }
+.sidebar .nav-item.active > .nav-link,
+.sidebar .nav-item .nav-link:hover { background:#5d4c41 !important; color:var(--ff-amber) !important; }
+.sidebar .brand-text { font-family:'Playfair Display',serif; font-size:1.2rem; color:#fff; }
+.navbar-dashboard { background:transparent !important; }
+.btn-primary { background:var(--ff-brown); border-color:var(--ff-brown); color:#fff; }
+.btn-primary:hover, .btn-primary:focus { background:#5d4c41; border-color:#5d4c41; color:#fff; }
+.btn-secondary { background:var(--ff-amber); border-color:var(--ff-amber); color:var(--ff-brown); }
+.btn-secondary:hover { background:#f2b02a; border-color:#f2b02a; color:var(--ff-brown); }
+.btn-outline-primary { color:var(--ff-brown); border-color:var(--ff-brown); }
+.btn-outline-primary:hover { background:var(--ff-brown); color:#fff; }
+.text-primary { color:var(--ff-brown) !important; }
+.bg-primary { background-color:var(--ff-brown) !important; }
+.thead-light th, .table thead th { background:#F3ECDF !important; color:var(--ff-brown) !important; }
+.card { border-radius:.75rem; }
+.form-control:focus, .form-select:focus { border-color:var(--ff-tan); box-shadow:0 0 0 .2rem rgba(255,192,60,.25); }
+.page-item.active .page-link { background:var(--ff-brown); border-color:var(--ff-brown); color:#fff; }
+.page-link { color:var(--ff-brown); }
+.avatar-inisial { width:38px; height:38px; background:var(--ff-amber); color:var(--ff-brown); display:inline-flex; align-items:center; justify-content:center; font-weight:700; }
+.notif-baru { background:#FFF7E0; }
+.stat-card .stat-ikon { width:48px; height:48px; border-radius:.75rem; display:flex; align-items:center; justify-content:center; background:#FFF1CC; color:var(--ff-brown); font-size:1.4rem; }
+.foto-thumb { width:64px; height:64px; object-fit:cover; border-radius:.5rem; }
+@media print {
+  .sidebar, .navbar, .navbar-top, footer, .no-print, .alert { display:none !important; }
+  .content { margin:0 !important; padding:0 !important; }
+}

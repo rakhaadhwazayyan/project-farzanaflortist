@@ -1,0 +1,291 @@
+/* Tema toko Farzana Florist (berbasis gaya ShopHub / Bootstrap 5)
+   Palet: #FAF7F0 krem • #FFC03C kuning • #493B32 cokelat tua • #A68B72 cokelat muda • #FFFFFF putih */
+:root {
+    --ff-cream: #faf7f0;
+    --ff-amber: #ffc03c;
+    --ff-brown: #493b32;
+    --ff-tan: #a68b72;
+    --ff-white: #ffffff;
+    --bs-body-bg: #faf7f0;
+    --bs-body-color: #493b32;
+    --bs-body-font-family: "Poppins", system-ui, sans-serif;
+    --bs-primary: #493b32;
+    --bs-primary-rgb: 73, 59, 50;
+    --bs-link-color: #493b32;
+    --bs-link-hover-color: #a68b72;
+    --bs-border-color: #e8dfcf;
+}
+body {
+    background: var(--ff-cream);
+    color: var(--ff-brown);
+    font-family: "Poppins", system-ui, sans-serif;
+}
+h1,
+h2,
+h3,
+.brand-font,
+.navbar-brand {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+}
+a {
+    color: var(--ff-brown);
+}
+a:hover {
+    color: var(--ff-tan);
+}
+
+.navbar-ff {
+    background: var(--ff-brown);
+    box-shadow: 0 2px 12px rgba(73, 59, 50, 0.25);
+}
+.navbar-ff .navbar-brand {
+    color: #fff;
+    font-size: 1.5rem;
+}
+.navbar-ff .nav-link {
+    color: #eadfd2;
+}
+.navbar-ff .nav-link:hover,
+.navbar-ff .nav-link.active {
+    color: var(--ff-amber);
+}
+.footer-ff {
+    background: var(--ff-brown);
+    color: #eadfd2;
+}
+.footer-ff a {
+    color: #eadfd2;
+    text-decoration: none;
+}
+.footer-ff a:hover {
+    color: var(--ff-amber);
+}
+
+.btn-ff-amber {
+    background: var(--ff-amber);
+    border-color: var(--ff-amber);
+    color: var(--ff-brown);
+    font-weight: 600;
+}
+.btn-ff-amber:hover {
+    background: #f2b02a;
+    border-color: #f2b02a;
+    color: var(--ff-brown);
+}
+.btn-primary,
+.btn-ff-dark {
+    background: var(--ff-brown);
+    border-color: var(--ff-brown);
+    color: #fff;
+}
+.btn-primary:hover,
+.btn-ff-dark:hover {
+    background: #5d4c41;
+    border-color: #5d4c41;
+    color: #fff;
+}
+.btn-outline-primary {
+    color: var(--ff-brown);
+    border-color: var(--ff-brown);
+}
+.btn-outline-primary:hover {
+    background: var(--ff-brown);
+    border-color: var(--ff-brown);
+    color: #fff;
+}
+.btn-outline-secondary {
+    color: var(--ff-tan);
+    border-color: var(--ff-tan);
+}
+.btn-outline-secondary:hover {
+    background: var(--ff-tan);
+    border-color: var(--ff-tan);
+    color: #fff;
+}
+.text-tan {
+    color: var(--ff-tan) !important;
+}
+.bg-cream {
+    background: var(--ff-cream) !important;
+}
+.badge.bg-secondary {
+    background: var(--ff-tan) !important;
+}
+
+.card {
+    border: 1px solid #efe7da;
+    border-radius: 1rem;
+    background: var(--ff-white);
+}
+.shadow-sm {
+    box-shadow: 0 4px 14px rgba(73, 59, 50, 0.08) !important;
+}
+.form-control,
+.form-select {
+    border-color: #e0d5c3;
+    border-radius: 0.6rem;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ff-tan);
+    box-shadow: 0 0 0 0.2rem rgba(255, 192, 60, 0.3);
+}
+.page-link {
+    color: var(--ff-brown);
+    border: none;
+    margin: 0 3px;
+    border-radius: 0.5rem !important;
+}
+.page-item.active .page-link {
+    background: var(--ff-brown);
+    color: #fff;
+}
+
+.hero {
+    background: linear-gradient(135deg, #493b32 0%, #6b5545 100%);
+    color: #fff;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    position: relative;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+}
+.hero .lead {
+    color: #eadfd2;
+}
+.hero-img {
+    max-height: 340px;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.3));
+}
+
+.kartu-produk {
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+    overflow: hidden;
+}
+.kartu-produk:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(73, 59, 50, 0.15) !important;
+}
+.kartu-produk .gambar {
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    width: 100%;
+    background: #f3ecdf;
+}
+.harga {
+    color: var(--ff-brown);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.chip {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 2rem;
+    background: #fff1cc;
+    color: var(--ff-brown);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+.chip-kategori {
+    background: #f1e9dc;
+}
+
+.kartu-kategori {
+    text-decoration: none;
+    text-align: center;
+    padding: 1.1rem 0.8rem;
+    display: block;
+    transition: 0.2s;
+}
+.kartu-kategori:hover {
+    background: #fff1cc;
+}
+.kartu-kategori i {
+    font-size: 1.8rem;
+    color: var(--ff-tan);
+}
+
+.galeri-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+.galeri-item img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    transition: transform 0.3s;
+    cursor: zoom-in;
+}
+.galeri-item:hover img {
+    transform: scale(1.06);
+}
+.galeri-item .label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0.6rem 0.8rem;
+    color: #fff;
+    font-size: 0.8rem;
+    background: linear-gradient(transparent, rgba(73, 59, 50, 0.85));
+    pointer-events: none;
+}
+
+.detail-utama {
+    border-radius: 1rem;
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    background: #f3ecdf;
+}
+.thumb {
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 0.6rem;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.thumb.aktif,
+.thumb:hover {
+    border-color: var(--ff-amber);
+}
+
+.tabel-info th {
+    width: 38%;
+    color: var(--ff-tan);
+    font-weight: 500;
+}
+.wa-float {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 1030;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+.wa-float:hover {
+    color: #fff;
+    transform: scale(1.07);
+}
+.auth-card {
+    max-width: 460px;
+    margin: 2rem auto;
+}
+.alert {
+    border-radius: 0.8rem;
+}
