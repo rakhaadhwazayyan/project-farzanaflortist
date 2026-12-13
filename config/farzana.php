@@ -14,16 +14,13 @@ return [
         ['bank' => 'DANA / OVO', 'nomor' => '081234567890', 'atas_nama' => 'Farzana Florist'],
     ],
     'jenis' => [
-        'Papan Bunga Standar',
-        'Papan Bunga Premium (Styrofoam)',
-        'Papan Bunga Akrilik',
-        'Papan Bunga Mini',
-        'Standing Flower',
+        'Papan Single',
+        'Papan Gandeng',
+        'Papan Bulat',
     ],
     'ukuran' => [
-        'Kecil (1 x 1,5 m)',
-        'Standar (2 x 1,5 m)',
-        'Besar (2,5 x 2 m)',
-        'Jumbo (3 x 2 m)',
+        'Single (2 x 1,5 m)',
+        'Gandeng (2 x 3 m)',
+        'Bulat (diameter 1,5 m)',
     ],
 ];
