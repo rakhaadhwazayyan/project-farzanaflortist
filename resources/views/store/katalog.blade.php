@@ -15,7 +15,7 @@
                 <select name="kategori" class="form-select">
                     <option value="">Semua Acara</option>
                     @foreach ($kategori as $k)
-                        <option value="{{ $k->slug }}" @selected(request('kategori') === $k->slug)>{{ $k->nama }}</option>
+                    <option value="{{ $k->slug }}" @selected(request('kategori')===$k->slug)>{{ $k->nama }}</option>
                     @endforeach
                 </select>
             </div>
@@ -23,15 +23,15 @@
                 <select name="jenis" class="form-select">
                     <option value="">Semua Jenis</option>
                     @foreach ($jenisList as $j)
-                        <option value="{{ $j }}" @selected(request('jenis') === $j)>{{ $j }}</option>
+                    <option value="{{ $j }}" @selected(request('jenis')===$j)>{{ $j }}</option>
                     @endforeach
                 </select>
             </div>
             <div class="col-6 col-lg-2">
                 <select name="sort" class="form-select">
                     <option value="">Terbaru</option>
-                    <option value="termurah" @selected(request('sort') === 'termurah')>Harga Terendah</option>
-                    <option value="termahal" @selected(request('sort') === 'termahal')>Harga Tertinggi</option>
+                    <option value="termurah" @selected(request('sort')==='termurah' )>Harga Terendah</option>
+                    <option value="termahal" @selected(request('sort')==='termahal' )>Harga Tertinggi</option>
                 </select>
             </div>
             <div class="col-6 col-lg-2 d-grid">
@@ -44,25 +44,25 @@
 <div class="mb-3 d-flex flex-wrap gap-2">
     <a href="{{ route('store.katalog') }}" class="chip text-decoration-none {{ request('kategori') ? '' : 'fw-bold' }}">Semua</a>
     @foreach ($kategori as $k)
-        <a href="{{ route('store.katalog', ['kategori' => $k->slug]) }}"
-            class="chip chip-kategori text-decoration-none {{ request('kategori') === $k->slug ? 'fw-bold border border-dark' : '' }}">{{ $k->nama }}</a>
+    <a href="{{ route('store.katalog', ['kategori' => $k->slug]) }}"
+        class="chip chip-kategori text-decoration-none {{ request('kategori') === $k->slug ? 'fw-bold border border-dark' : '' }}">{{ $k->nama }}</a>
     @endforeach
 </div>
 
 @if ($produk->count())
-    <div class="row g-4">
-        @foreach ($produk as $p)
-            <div class="col-6 col-lg-4">@include('store._kartu', ['produk' => $p])</div>
-        @endforeach
-    </div>
-    <div class="mt-4 d-flex justify-content-center">{{ $produk->links() }}</div>
+<div class="row g-4">
+    @foreach ($produk as $p)
+    <div class="col-6 col-lg-4">@include('store._kartu', ['produk' => $p])</div>
+    @endforeach
+</div>
+<div class="mt-4 d-flex justify-content-center">{{ $produk->links() }}</div>
 @else
-    <div class="card shadow-sm text-center p-5">
-        <i class="bi bi-search fs-1 text-tan"></i>
-        <h5 class="mt-2">Papan bunga tidak ditemukan</h5>
-        <p class="text-tan mb-3">Coba ubah kata kunci atau pesan desain custom sesuai keinginan Anda.</p>
-        <div><a href="{{ route('pesanan.create') }}" class="btn btn-ff-amber">Pesan Desain Custom</a></div>
-    </div>
+<div class="card shadow-sm text-center p-5">
+    <i class="bi bi-search fs-1 text-tan"></i>
+    <h5 class="mt-2">Papan bunga tidak ditemukan</h5>
+    <p class="text-tan mb-3">Coba ubah kata kunci atau pesan papan bunga custom sesuai keinginan Anda.</p>
+    <div><a href="{{ route('pesanan.create') }}" class="btn btn-ff-amber">Pesan Papan Bunga Custom</a></div>
+</div>
 @endif
 
 @endsection

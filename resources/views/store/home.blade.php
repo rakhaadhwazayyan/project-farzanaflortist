@@ -57,11 +57,11 @@
         ['bi-scissors', '5. Pantau Proses', 'Lihat status pembuatan & tanya admin kapan saja.'],
         ['bi-camera', '6. Foto Dokumentasi', 'Terima bukti pemasangan melalui WhatsApp.'],
         ] as [$ikon, $judul, $teks])
-        <div class="col-6 col-md-4 col-lg-2">
-            <div class="card h-100 shadow-sm p-3">
-                <i class="bi {{ $ikon }} fs-2 text-tan"></i>
-                <div class="fw-semibold mt-2">{{ $judul }}</div>
-                <small class="text-tan">{{ $teks }}</small>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm p-4">
+                <i class="bi {{ $ikon }} fs-1 text-tan"></i>
+                <div class="fw-semibold fs-5 mt-2">{{ $judul }}</div>
+                <p class="text-tan mb-0">{{ $teks }}</p>
             </div>
         </div>
         @endforeach

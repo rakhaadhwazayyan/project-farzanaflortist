@@ -89,12 +89,12 @@
 
                     @if ($pengguna->isCustomer())
                     <li class="nav-item ms-lg-2">
-                        <a class="btn btn-ff-amber btn-sm" href="{{ route('pesanan.create') }}"><i class="bi bi-plus-circle"></i> Pesan Sekarang</a>
+                        <a class="btn btn-ff-amber" href="{{ route('pesanan.create') }}"><i class="bi bi-plus-circle"></i> Pesan Custom</a>
                     </li>
                     @endif
                     @else
                     <li class="nav-item">
-                        <a class="btn btn-outline-light btn-sm" href="{{ route('login') }}"><i class="bi bi-person-lock"></i> Masuk</a>
+                        <a class="btn btn-outline-light" href="{{ route('login') }}"><i class="bi bi-box-arrow-in-right"></i> Masuk</a>
                     </li>
                     <li class="nav-item ms-lg-1 mt-2 mt-lg-0">
                         <a class="btn btn-ff-amber btn-sm" href="{{ route('register') }}">Daftar</a>
@@ -122,7 +122,7 @@
                     <ul class="list-unstyled small mb-0">
                         <li><a href="{{ route('store.katalog') }}">Katalog Papan Bunga</a></li>
                         <li><a href="{{ route('store.galeri') }}">Galeri Foto</a></li>
-                        <li><a href="{{ route('pesanan.create') }}">Pesan Papan Bunga</a></li>
+                        <li><a href="{{ route('pesanan.create') }}">Pesan Papan Bunga Custom</a></li>
                     </ul>
                 </div>
                 <div class="col-md-4">
@@ -149,6 +149,16 @@
 
     <script src="{{ asset('vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
     @include('layouts._lightbox')
+    <script>
+        document.addEventListener('click', function(e) {
+            var tombol = e.target.closest('[data-toggle-password]');
+            if (!tombol) return;
+            var input = document.getElementById(tombol.dataset.togglePassword);
+            var tampil = input.type === 'password';
+            input.type = tampil ? 'text' : 'password';
+            tombol.querySelector('i').className = tampil ? 'bi bi-eye-slash' : 'bi bi-eye';
+        });
+    </script>
     @stack('scripts')
 </body>
 
